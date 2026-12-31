@@ -1,0 +1,26 @@
+[package]
+name = "shukla-panchang"
+version = "0.1.1"
+edition = "2021"
+description = "A Hindu luni-solar calendar (panchangam) engine — tithi, nakshatra, yoga, karana, rashi, sunrise/sunset, Rahu-kalam and more, from first-principles astronomical formulae. Also known as పంచాంగం in Telugu."
+license = "MIT"
+repository = "https://github.com/sandeep-miriyala/shukla-panchang"
+readme = "README.md"
+keywords = ["panchang", "panchangam", "telugu", "hindu-calendar", "astronomy"]
+categories = ["algorithms", "date-and-time", "wasm"]
+
+[lib]
+# Pinned explicitly so the compiled artifact's filename (vs_panchang.wasm)
+# stays stable across crate renames/version bumps for anything already
+# consuming it by that name.
+name = "vs_panchang"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+libm = "0.2"
+
+[profile.release]
+opt-level = "z"
+lto = true
+panic = "abort"
+codegen-units = 1
