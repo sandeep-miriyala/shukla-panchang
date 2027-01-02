@@ -1,6 +1,6 @@
 [package]
 name = "shukla-panchang"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
 description = "A Hindu luni-solar calendar (panchangam) engine — tithi, nakshatra, yoga, karana, rashi, sunrise/sunset, Rahu-kalam and more, from first-principles astronomical formulae. Also known as పంచాంగం in Telugu."
 license = "MIT"

@@ -1,0 +1,43 @@
+{
+  "name": "shukla-panchang",
+  "version": "0.1.0",
+  "description": "A Hindu luni-solar calendar (panchangam) engine — tithi, nakshatra, yoga, karana, sunrise/sunset — as a precompiled WebAssembly module, no build step required. Also known as పంచాంగం in Telugu.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./vs_panchang.wasm": "./vs_panchang.wasm"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "vs_panchang.wasm",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "panchang",
+    "panchangam",
+    "telugu",
+    "hindu-calendar",
+    "tithi",
+    "nakshatra",
+    "wasm",
+    "webassembly"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sandeep-miriyala/shukla-panchang.git",
+    "directory": "npm/shukla-panchang"
+  },
+  "homepage": "https://crates.io/crates/shukla-panchang",
+  "engines": {
+    "node": ">=18"
+  }
+}
